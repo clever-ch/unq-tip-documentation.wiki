@@ -1,6 +1,6 @@
 # S.O.S Pets
 
-![](https://github.com/clever-ch/unq-tip-documentation/blob/clever-doc/Imagenes/Logo%20SOSPets.jpg)
+![](https://github.com/clever-ch/unq-tip-documentation/blob/clever-doc/Img/Logo%20SOSPets.jpg)
 
 ## Objetivo
 Contar con una aplicación que nos permita gestionar rescates de mascotas (animales encontrados y perdidos).
