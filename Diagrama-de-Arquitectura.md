@@ -1,0 +1,1 @@
+![](https://github.com/clever-ch/unq-tip-documentation/blob/clever-doc/Img/Diagrama%20arquitectura.jpg)
