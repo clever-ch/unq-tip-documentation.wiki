@@ -1,4 +1,4 @@
-# SOS Pets
+# S.O.S Pets
 ## Motivación
 La idea del proyecto surgió debido a la necesidad de contar con una aplicación donde la gente pueda recurrir de forma rápida y sencilla a localizar su mascota perdida. O el caso contrario, personas que se preocupan por los animales perdidos, logren encontrar a los dueños de los mismos.
 
