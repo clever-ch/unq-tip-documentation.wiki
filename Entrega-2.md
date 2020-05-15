@@ -15,4 +15,4 @@ El usuario contara con sus publicaciones y sus servicios publicados para consult
 * ## Lenguaje
 Posibilidad de ver las pantallas en ESPAÑOL O INGLES.
 
-![Caso de uso E2](https://github.com/clever-ch/unq-tip-documentation/blob/nico-doc/Img/Diagrama%20casos%20de%20uso%20E2.png)
+![Casos de uso E2](https://github.com/clever-ch/unq-tip-documentation/blob/nico-doc/Img/Casos%20de%20uso%20E2.png)
