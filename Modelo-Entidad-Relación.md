@@ -1,1 +1,1 @@
-![](https://github.com/clever-ch/unq-tip-documentation/blob/clever-doc/Img/UML.jpg)
+![](https://github.com/clever-ch/unq-tip-documentation/blob/master/Img/UML.jpg)
